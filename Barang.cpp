@@ -2,4 +2,8 @@
 using namespace std;
 
 class Barang {
-private:
+
+
+public:
+    string nama;
+    int jumlah;
