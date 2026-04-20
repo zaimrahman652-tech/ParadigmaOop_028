@@ -34,3 +34,9 @@ int main() {
     // Object nonElektronik
     Barang nonElektronik("Buku", 25, "Non Elektronik", "2026-01-15");
 
+    // Menampilkan data
+    elektronik.tampilkanData();
+    nonElektronik.tampilkanData();
+
+    return 0;
+}
