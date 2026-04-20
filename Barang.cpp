@@ -31,3 +31,6 @@ int main() {
     // Object elektronik
     Barang elektronik("Laptop", 10, "Elektronik", "2026-03-01");
 
+    // Object nonElektronik
+    Barang nonElektronik("Buku", 25, "Non Elektronik", "2026-01-15");
+
