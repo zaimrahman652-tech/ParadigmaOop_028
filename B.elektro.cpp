@@ -41,3 +41,9 @@ int main() {
     nonElektronik.kategori = "Non Elektronik";
     nonElektronik.tanggalProduksi = "2026-01-15";
 
+    // Tampilkan data
+    elektronik.tampilkanData();
+    nonElektronik.tampilkanData();
+
+    return 0;
+}
