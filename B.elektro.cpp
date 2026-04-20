@@ -29,4 +29,8 @@ int main() {
     Barang elektronik;
     Barang nonElektronik;
 
-   
+    // Isi data object elektronik
+    elektronik.nama = "Laptop";
+    elektronik.jumlah = 10;
+    elektronik.kategori = "Elektronik";
+    elektronik.tanggalProduksi = "2026-03-01";
