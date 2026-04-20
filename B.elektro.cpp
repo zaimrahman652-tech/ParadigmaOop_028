@@ -34,3 +34,10 @@ int main() {
     elektronik.jumlah = 10;
     elektronik.kategori = "Elektronik";
     elektronik.tanggalProduksi = "2026-03-01";
+
+    // Isi data object nonElektronik
+    nonElektronik.nama = "Buku";
+    nonElektronik.jumlah = 25;
+    nonElektronik.kategori = "Non Elektronik";
+    nonElektronik.tanggalProduksi = "2026-01-15";
+
