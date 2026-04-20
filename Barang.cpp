@@ -26,3 +26,8 @@ public:
         cout << "-----------------------------" << endl;
     }
 };
+
+int main() {
+    // Object elektronik
+    Barang elektronik("Laptop", 10, "Elektronik", "2026-03-01");
+
