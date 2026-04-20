@@ -9,5 +9,6 @@ class Mahasiswa {
     float nilai ;
 
     void printData() {
- 
-
+        cout << nim << endl;
+        cout << nama << endl;
+  
