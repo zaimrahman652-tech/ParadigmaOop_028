@@ -16,3 +16,8 @@ public:
         kategori = k;
         tanggalProduksi = t;
     }
+
+    // Method untuk menampilkan data
+    void tampilkanData() {
+        cout << "Nama Barang      : " << nama << endl;
+        cout << "Jumlah           : " << jumlah << endl;
