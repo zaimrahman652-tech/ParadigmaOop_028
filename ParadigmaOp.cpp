@@ -17,3 +17,6 @@ class Mahasiswa {
 };
 int main() {
     Mahasiswa mhs;
+    mhs.nim = 12345;
+    mhs.nama = "John Doe";
+   
