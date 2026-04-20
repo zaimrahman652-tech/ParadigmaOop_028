@@ -9,3 +9,6 @@ public:
     int jumlah;
     string kategori;
     string tanggalProduksi;
+    // Constructor
+    Barang(string n, int j, string k, string t) {
+  
