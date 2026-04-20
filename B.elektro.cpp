@@ -24,3 +24,9 @@ public:
         cout << "-----------------------------" << endl;
     }
 };
+
+int main() {
+    Barang elektronik;
+    Barang nonElektronik;
+
+   
