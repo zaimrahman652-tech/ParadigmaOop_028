@@ -11,4 +11,7 @@ class Mahasiswa {
     void printData() {
         cout << nim << endl;
         cout << nama << endl;
-  
+        cout << nilai << endl;
+
+    } // batas class
+};
